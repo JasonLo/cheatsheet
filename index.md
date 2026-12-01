@@ -33,6 +33,7 @@
 - [Package & project management with uv](cheatsheets/package-management-uv.md)
 - [Python package release workflow with gh](cheatsheets/python-package-release-workflow-gh.md)
 - [Querying and syncing academic publication metadata with pyalex](cheatsheets/querying-and-syncing-academic-publication-metadata-pyalex.md)
+- [Reading and writing YAML config files in Python with pyyaml](cheatsheets/reading-and-writing-yaml-config-files-in-python-with-pyyaml.md)
 - [Self-contained scripts with uv](cheatsheets/self-contained-scripts-uv.md)
 - [Self-maintenance with anthropics/claude-code-action](cheatsheets/self-maintenance-claude-code-action.md)
 - [Static sites with Astro](cheatsheets/static-sites-astro.md)
