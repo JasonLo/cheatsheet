@@ -20,7 +20,7 @@ response = client.responses.parse(
     input=[{"role": "user", "content": "Extract from: ..."}],
     text_format=ExtractionResult,
 )
-result = response(output_parsed  # ExtractionResult instance
+result = response.output_parsed  # ExtractionResult instance
 ```
 
 ## Typical usage patterns
