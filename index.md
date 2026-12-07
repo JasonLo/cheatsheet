@@ -36,6 +36,7 @@
 - [Self-contained scripts with uv](cheatsheets/self-contained-scripts-uv.md)
 - [Self-maintenance with anthropics/claude-code-action](cheatsheets/self-maintenance-claude-code-action.md)
 - [Static sites with Astro](cheatsheets/static-sites-astro.md)
+- [Structured extraction with the OpenAI Python SDK with openai](cheatsheets/structured-extraction-with-the-openai-python-sdk-with-openai.md)
 - [Submitting and monitoring HPC batch jobs with htcondor](cheatsheets/submitting-and-monitoring-hpc-batch-jobs-htcondor.md)
 - [Testing with pytest](cheatsheets/testing-pytest.md)
 - [Testing TypeScript with jsdom with Vitest](cheatsheets/testing-typescript-with-jsdom-vitest.md)
